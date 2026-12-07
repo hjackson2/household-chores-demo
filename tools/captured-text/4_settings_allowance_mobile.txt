@@ -1,0 +1,416 @@
+↻ Release to refresh
+Board
+1
+Settings
+Help
+Kiosk
+App version 40cb502694
+? Help
+Settings
+Guardians only · Alex
+← Back
+SETUP INTERVIEW
+Walk through everything again with your current answers filled in. Nothing is erased.
+Rerun setup interview
+JUMP TO A SECTION
+Guardians & children
+Kitchen screen
+Allowance
+Bonus
+Screen time
+Chores
+Default times
+Groups
+Skip days
+Practice weeks
+Other
+Backups
+
+Each section has its own Save button and saves only that section. Rule changes start next week by default (see “When should changes start?”); past weeks never change. A backup is taken automatically before every save.
+
+HOUSEHOLD
+Name
+GUARDIANS
+Has access
+Guardian (can edit)
+View-only
+Remove
++ Add a guardian
+
+ℹ️ The app only stores this list. Who can actually sign in still comes from Cloudflare Access plus the app's access lists, and only the account owner can change those. “Pending access” means not on those lists yet.
+
+ALLOWANCE
+Use allowance for this household
+Show amounts as
+$ tally
+Points
+
+No money moves in this app. It only records what's owed. Guardians pay outside the app and are responsible for any real-world payment.
+
+Turn off to track chores only. All money amounts, bonus and payout are hidden. Your money settings are kept if you turn it back on.
+
+CHILDREN
+⭐
+Remove
+🦊
+🐼
+🐯
+🐸
+🦄
+🐙
+🐢
+🦁
+🐨
+🐝
+🚀
+⭐
+⚽
+🎨
+🎸
+🌈
+Profile PIN (shared tablet): none
+ Set PIN
+⭐
+Remove
+🦊
+🐼
+🐯
+🐸
+🦄
+🐙
+🐢
+🦁
+🐨
+🐝
+🚀
+⭐
+⚽
+🎨
+🎸
+🌈
+Profile PIN (shared tablet): none
+ Set PIN
+
+Use a nickname or initial, not a full real name. No photos, birthdays, phone numbers or school names. The PIN only switches profiles on a shared tablet; it's stored hashed.
+
++ Add a child
+Save household
+START OVER
+Restart setup interview
+Reset all data…
+
+Restart setup interview walks through household, members, chores and allowance again with your current answers filled in. Nothing is erased.
+Reset all data erases everything for this household and starts the interview from blank. You type RESET to confirm, and a snapshot is kept on the server so it can be undone.
+
+CHILD SIGN-IN WITH A PIN
+
+Your child opens http://localhost:8799/kid/ on their phone, taps their name and types this PIN. No Google sign-in needed. They can only see their own board and mark today's chores done; each one waits for a guardian to confirm. 4 to 6 digits. After 5 wrong tries PIN sign-in pauses for 15 minutes (24 hours after repeated lockouts).
+
+Sam
+PIN set
+Reset PIN
+Sign out Sam's devices
+Turn off PIN sign-in
+Jordan
+PIN set
+Reset PIN
+Sign out Jordan's devices
+Turn off PIN sign-in
+
+Setting or resetting a PIN also signs out every device that used the old one. Only a salted hash is stored, never the PIN.
+
+NOTIFICATIONS
+
+Text only, never pictures. Nothing is sent yet; this is what they'll say.
+
+Show examples
+CLOSE THIS HOUSEHOLD
+
+Stops the household. All data is deleted 30 days later (retention policy). You can change your mind until then.
+
+Close household
+RULES BELOW ARE FOR
+Child
+Sam
+Jordan
+MONEY
+Weekly allowance ($) ?
+Money off per miss ($) ?
+Most money off in a week ($) ?
+Lowest weekly payout ($) ?
+Payday ?
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Saved
+Save this section
+PERFECT-WEEK BONUS
+?
+Bonus on ?
+Bonus amount ($) ?
+Only when every chore is checked ?
+Saved
+Save this section
+SCREEN TIME
+?
+Starting hours a day ?
+Drops when misses are more than ?
+Hours it drops by ?
+Hours a perfect week brings back ?
+Most hours a day ?
+Saved
+Save this section
+CHORES AND THE DAYS THEY COUNT
+?
+Delete
+Room (optional)
+Kitchen
+Bedroom
+Bathroom
+Living room
+Laundry room
+Outdoors
+Pets
+Personal
+Anywhere
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Paused
+Morning
+After school
+Evening
+Bedtime
+One check-off a day
+Checklist (optional guide shown to your child, one item per line)
+Delete
+Room (optional)
+Kitchen
+Bedroom
+Bathroom
+Living room
+Laundry room
+Outdoors
+Pets
+Personal
+Anywhere
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Paused
+Morning
+After school
+Evening
+Bedtime
+One check-off a day
+Checklist (optional guide shown to your child, one item per line)
+Delete
+Room (optional)
+Kitchen
+Bedroom
+Bathroom
+Living room
+Laundry room
+Outdoors
+Pets
+Personal
+Anywhere
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Paused
+Morning
+After school
+Evening
+Bedtime
+One check-off a day
+Checklist (optional guide shown to your child, one item per line)
+Delete
+Room (optional)
+Kitchen
+Bedroom
+Bathroom
+Living room
+Laundry room
+Outdoors
+Pets
+Personal
+Anywhere
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Paused
+Morning
+After school
+Evening
+Bedtime
+One check-off a day
+Checklist (optional guide shown to your child, one item per line)
+Add a chore: a single chore, a whole room (e.g. Clean bathroom, with a checklist), or your own.
+＋ Pick a common chore or a whole room…
+Clean a room (whole room)
+Clean bathroom (whole room)
+Clean toilet
+Hang towels
+Wipe sink
+Clean bedroom (whole room)
+Make bed
+Put away laundry
+Tidy room
+Clean kitchen (whole room)
+Clear the table
+Load dishwasher
+Set the table
+Take out trash
+Unload dishwasher
+Wipe counters
+Clean laundry room (whole room)
+Fold laundry
+Clean living room (whole room)
+Dust
+Pick up toys
+Vacuum
+Clean outdoors (whole room)
+Take bins to curb
+Water plants
+Brush teeth
+Homework
+Pack school bag
+Practice instrument
+Clean litter box
+Clean pets (whole room)
+Feed pet
+Walk dog
+Other area (whole room)…
+Your own chore (type a name)…
++ Add your own chore
+Saved
+Save this section
+DEFAULT TIMES
+
+When a chore in each time of day is due (used for phone alerts). Weekend = Saturday and Sunday. A chore with its own set time or “by 8 PM” deadline keeps it. Starts with the week you pick below; past weeks never change.
+
+	Weekday	Weekend
+Morning		
+Afternoon (after school)		
+Evening		
+Bedtime		
+Saved
+Save this section
+PRACTICE / GRACE WEEKS
+?
++ Add a practice week
+Practice week pays ($) ?
+Saved
+Save this section
+'TALK WITH YOUR CHILD' FLAG
+?
+Flag is on ?
+Flag the week when any of these chores is missed (pick as many as you like; each counts on its own):
+Make bed
+Feed the dog
+Dishes
+Trash and recycling
+Saved
+Save this section
+SUMMARY TIMES
+?
+Nightly summary ?
+Sunday summary ?
+Saved
+Save this section
+SKIP DAYS
+?
++ Add a skip day
+Saved
+Save this section
+KITCHEN SCREEN
+?
+Colours
+Match device
+Light
+Dark
+Dim at night ?
+Dim from (hour, 0–23) ?
+Until (hour, 0–23) ?
+Saved
+Save this section
+SUGGESTED EXTRAS
+Lock weeks after (days)Suggested ?
+Review if excused more thanSuggested ?
+Show % to savingsSuggested ?
+Saved
+Save this section
+AUTOMATIC BACKUPS
+
+Taken before every save here, in Setup and in Household. Kept 90 days.
+
+Show backups
+WHEN SHOULD CHANGES START?
+?
+Next week (Sun Dec 13)
+This week, already started (Sun Dec 6)
+Pick a week (Sunday)
+Save changes
+No unsaved changes.
+KITCHEN SCREEN PAIRING
+?
+Screen name
+Create one-time link
+No screens paired.
+CHORES THAT FAIL TOGETHER ?
+No groups. Every missed chore counts on its own.
++ Add a group
+Saved
+Save this section
+CHANGE HISTORY
+Last synced at 10:46 AM
+Match phone
+Light
+Dark
+PHONE ALERTS
+
+Text-only alerts that vibrate your phone. One alert per chore per day. Tap one to open the app.
+
+Enable alerts on this phone
+Send test alert
+Heads-up before a chore is due
+No heads-up
+5 minutes
+10 minutes
+15 minutes
+30 minutes
+1 hour
+Grace period after the due time (minutes)
+Quiet hours (no alerts)
+From
+To
+WHO GETS ALERTS
+Alex: overdue chores (whole household)
+Sam: heads-ups for own chores (locked)
+Sam: overdue for own chores (locked)
+Jordan: heads-ups for own chores (locked)
+Jordan: overdue for own chores (locked)
+Alerts for children are locked off. Turning them on needs a separate approved step tied to the child's own sign-in access.
+Save alert settings
+--- title: Household Chores & Allowance
