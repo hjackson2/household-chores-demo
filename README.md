@@ -53,4 +53,4 @@ The demo clock is frozen at **Wed Dec 9, 2026, 5:30 PM** so the screens always l
 - `tools/capture.py` screenshot script; `tools/captured-text/` the visible text of each captured screen (used for the privacy check)
 
 ## Not included on purpose
-Deployment scripts, the real household's data, rollback scripts, internal status notes, and anything that talks to a cloud account. This folder is a **draft for review**; nothing has been published or deployed.
+Deployment scripts, the real household's data, rollback scripts, internal status notes, and anything that talks to a cloud account.
