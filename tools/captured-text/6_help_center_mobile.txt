@@ -1,0 +1,55 @@
+↻ Release to refresh
+Board
+Help
+Help
+← Back
+Search help
+Search
+Getting started
+Getting started for guardians
+Getting started for kids For kids
+FAQ
+How is the allowance worked out?
+How do deductions work?
+How do I excuse a whole day or a few days?
+What are chore groups?
+What are time-of-day slots?
+How does the screen-time limit work?
+What is a practice (grace) week?
+When and how is the allowance paid?
+Why do changes start next week?
+Editing setup vs starting over
+Troubleshooting
+Changes aren't showing on another phone
+Using the app offline
+What does “Update ready” mean?
+Kitchen screen (kiosk) and pairing
+Light and dark mode
+A guardian shows “Pending access”
+Glossary
+Allowance
+The money your child gets for a week.
+Miss
+A chore (or time slot) marked Needs redo.
+Excused
+A chore that doesn't count that day, e.g. a sick day. Never a miss. A guardian can excuse a whole day or a date range from the board.
+Floor
+The lowest weekly payout. Misses can't take the allowance below it.
+Bonus
+Extra money for a perfect week.
+Slot
+A time of day for a chore. Each slot is its own check-off.
+Chore group
+Chores that fail together: missing several on one day can count as one miss.
+Practice week
+A grace week that pays a flat amount; nothing comes off.
+Next-week rule
+Rule changes start next Sunday unless you confirm otherwise.
+Guardian
+An adult in the household. Guardians can edit; view-only guardians can look.
+Kiosk
+A shared screen, like a kitchen tablet, showing the board.
+Payday
+The day you hand over the allowance.
+App version 40cb502694
+--- title: Household Chores & Allowance

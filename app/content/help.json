@@ -1,0 +1,596 @@
+{
+ "_note": "Edit this file to change in-app help. No code changes needed. Keys under 'settings' match Settings fields; 'steps' maps each setup step to 'why' entries.",
+ "why": {
+  "household": {
+   "t": "",
+   "why": "A name makes it clear whose board you're looking at, especially if a guardian helps out in more than one family.",
+   "think": [
+    "Use something everyone in the house recognises.",
+    "Kids see this name too."
+   ],
+   "def": "Your family name, e.g. “The Rivera household”."
+  },
+  "guardians": {
+   "t": "",
+   "why": "Every adult who helps with chores can be listed. Guardians can change rules; view-only guardians (a grandparent or sitter) can look without changing anything.",
+   "think": [
+    "Who checks chores most evenings?",
+    "Who should be able to change money rules, and who just needs to see the board?"
+   ],
+   "def": "You as Guardian. Add others later in Settings."
+  },
+  "children": {
+   "t": "",
+   "why": "Each child gets their own chores, money rules and screen time, so a younger child's list can be shorter and simpler.",
+   "think": [
+    "Are the children ready for the same rules, or should they differ by age?",
+    "Use first names or nicknames only."
+   ],
+   "def": "One child to start; add siblings once the routine works."
+  },
+  "chores": {
+   "t": "",
+   "why": "Kids do better with a short list they can see than a long list they forget. Picking the days each chore really happens keeps the list honest: no misses for a kitchen that wasn't used.",
+   "think": [
+    "Which chores happen every day, and which only on school days or weekends?",
+    "Is each chore clear enough that you'd both agree on “done”? Add a how-to line in Settings later.",
+    "Would one more chore help, or just add more ways to miss?"
+   ],
+   "def": "Start with 3–5 chores. You can add more once the routine sticks."
+  },
+  "groups": {
+   "t": "",
+   "why": "Some chores are really one job: if the bedroom gets skipped, the bathroom usually does too. Counting that as several misses can feel like piling on. A group lets one rough evening cost one miss.",
+   "think": [
+    "Which chores tend to get skipped together?",
+    "Would you rather each miss count, so every chore matters on its own?",
+    "Grouping a chore with itself makes all its time slots count as one miss a day."
+   ],
+   "def": "No groups at first. Add one if a single bad evening keeps costing several misses."
+  },
+  "allowance": {
+   "t": "",
+   "why": "A steady weekly amount gives your child something to plan around. It's easier to raise later than to cut.",
+   "think": [
+    "What would they spend it on? Does the amount fit that?",
+    "How does it compare with what siblings get, now or at the same age?",
+    "Will part of it go to savings?"
+   ],
+   "def": "A round number you're happy to pay every week, even in a so-so week."
+  },
+  "deductions": {
+   "t": "",
+   "why": "A small, predictable amount off per miss makes the link between chores and money easy to see, without one bad day costing the whole week.",
+   "think": [
+    "Could your child work out their payout in their head? Simple numbers help.",
+    "Should there be a cap so a bad week still leaves something?",
+    "Does $1 a miss feel meaningful for this allowance?"
+   ],
+   "def": "$1 per miss, with a weekly cap so the floor still matters."
+  },
+  "bonus": {
+   "t": "",
+   "why": "A bonus gives a clear, positive goal on top of avoiding misses. Making it need a fully checked week keeps it fair: nobody gets it because no one marked anything.",
+   "think": [
+    "Is a perfect week realistic for your child right now?",
+    "Should the bonus be money, or would screen time mean more?",
+    "If it's rarely earned, would a smaller, easier bonus work better?"
+   ],
+   "def": "On, about a third of the weekly amount, only when every chore was checked."
+  },
+  "screen": {
+   "t": "",
+   "why": "Tying screen time to a few misses (not one) leaves room for an off day, while a rough week has a visible cost. Earning hours back with a perfect week gives a way to recover.",
+   "think": [
+    "How many misses in a week is “a rough week” in your house?",
+    "Is the drop big enough to notice but small enough to win back?",
+    "Will both guardians enforce the same hours?"
+   ],
+   "def": "Drop 1 hour a day after more than 10 misses; win it back with a perfect week."
+  },
+  "practice": {
+   "t": "",
+   "why": "A practice week lets everyone learn the app and the routine with no money at stake. Misses still show, so it's clear what would have counted.",
+   "think": [
+    "Is this a brand-new routine, or a tweak to one that works?",
+    "Would one week be enough, or are there a lot of new chores?"
+   ],
+   "def": "Start with a practice week so the kids learn the system without penalties."
+  },
+  "exceptions": {
+   "t": "",
+   "why": "Sick days and trips happen. Marking them ahead means nobody gets a miss for a day they couldn't have done the chores, and you don't have to remember to fix it later.",
+   "think": [
+    "Any trips, shows or busy weekends coming up?",
+    "Should the whole day be excused, or only some chores? (Pick chores in Settings.)"
+   ],
+   "def": "Leave this empty for now. Add days in Settings whenever they come up."
+  },
+  "payout": {
+   "t": "",
+   "why": "Paying on the same day every week makes it a routine your child can count on, and gives you time to check the last few days first.",
+   "think": [
+    "Which day do you reliably have cash or time to transfer?",
+    "Paying a day or two after the week ends gives time to sort out disagreements."
+   ],
+   "def": "Sunday, right as the new week starts."
+  },
+  "review": {
+   "t": "",
+   "why": "Changes start next week so the rules never change in the middle of a week your child is already working on. That keeps it fair and avoids “but you said…” moments.",
+   "think": [
+    "Have you talked through the new rules with your child before they start?",
+    "Is there anything here you'd struggle to enforce?"
+   ],
+   "def": "Save now; the new rules start next Sunday."
+  },
+  "slots": {
+   "t": "Time-of-day slots",
+   "why": "Splitting a chore into Morning and Evening makes each part its own check-off, so a good morning still counts even if the evening slips.",
+   "think": [
+    "Does this chore really happen twice a day, or is one check enough?",
+    "More slots means more chances to miss. Use a group (next step) if you don't want that."
+   ],
+   "def": "One slot per chore. Add a second only where the job truly happens twice."
+  },
+  "floor": {
+   "t": "Lowest weekly payout (the floor)",
+   "why": "A floor means a rough week never wipes out the allowance completely, so there's always something worth trying for next week.",
+   "think": [
+    "What's the least that still feels like an allowance?",
+    "Too high a floor and misses stop mattering much."
+   ],
+   "def": "About a third of the weekly amount (for $12, a $4 floor)."
+  }
+ },
+ "steps": {
+  "household": [
+   "household"
+  ],
+  "guardians": [
+   "guardians"
+  ],
+  "children": [
+   "children"
+  ],
+  "chores": [
+   "chores",
+   "slots"
+  ],
+  "groups": [
+   "groups"
+  ],
+  "allowance": [
+   "allowance",
+   "floor"
+  ],
+  "deductions": [
+   "deductions"
+  ],
+  "bonus": [
+   "bonus"
+  ],
+  "screen": [
+   "screen"
+  ],
+  "practice": [
+   "practice"
+  ],
+  "exceptions": [
+   "exceptions"
+  ],
+  "payout": [
+   "payout"
+  ],
+  "review": [
+   "review"
+  ]
+ },
+ "settings": {
+  "weekly": {
+   "text": "How much your child gets for a normal week before anything comes off.",
+   "why": "allowance"
+  },
+  "perMiss": {
+   "text": "How much comes off for each missed chore.",
+   "why": "deductions"
+  },
+  "deductionCap": {
+   "text": "The most that can come off in one week, no matter how many misses.",
+   "why": "deductions"
+  },
+  "minPayout": {
+   "text": "Your child never gets less than this in a counted week (the floor).",
+   "why": "floor"
+  },
+  "payoutDow": {
+   "text": "The day you hand over the allowance. Your child sees it on their screen.",
+   "why": "payout"
+  },
+  "payout": {
+   "text": "The day you hand over the allowance.",
+   "why": "payout"
+  },
+  "bonus": {
+   "text": "Extra money for a perfect week. With 'Only when every chore is checked', a week only counts as perfect once every chore has been marked.",
+   "why": "bonus"
+  },
+  "bonus.enabled": {
+   "text": "Turns the perfect-week bonus on or off.",
+   "why": "bonus"
+  },
+  "bonus.amount": {
+   "text": "How much the perfect-week bonus pays.",
+   "why": "bonus"
+  },
+  "bonus.requireComplete": {
+   "text": "A week only counts as perfect when every chore was actually checked, so an unmarked week can't earn the bonus.",
+   "why": "bonus"
+  },
+  "screen": {
+   "text": "Daily screen time. If a week has more misses than the limit, next week drops by the set hours. A perfect week brings hours back, up to the most hours a day.",
+   "why": "screen"
+  },
+  "screen.start": {
+   "text": "Daily screen hours at the start of the season.",
+   "why": "screen"
+  },
+  "screen.cutThreshold": {
+   "text": "If a week has MORE misses than this, next week's screen time drops.",
+   "why": "screen"
+  },
+  "screen.cutHours": {
+   "text": "How many hours a day screen time drops after a rough week.",
+   "why": "screen"
+  },
+  "screen.restoreOnPerfect": {
+   "text": "How many hours a perfect week wins back.",
+   "why": "screen"
+  },
+  "screen.max": {
+   "text": "Screen time never goes above this.",
+   "why": "screen"
+  },
+  "chores": {
+   "text": "Each chore can count on different days and at different times of day. Paused chores don't count and don't show. Deleting a chore only affects weeks from the start date you pick; old weeks keep their history.",
+   "why": "chores"
+  },
+  "slots": {
+   "text": "Morning, After school, Evening, Bedtime or a set time. Each time of day is its own check-off and can be its own miss.",
+   "why": "slots"
+  },
+  "groups": {
+   "text": "Group chores that are really one job. With 'Group counts as one miss', missing several of them on the same day costs one miss. With 'Each miss counts', every chore counts on its own.",
+   "why": "groups"
+  },
+  "practice": {
+   "text": "Practice (grace) weeks pay a flat amount. Misses are still tracked, but nothing comes off and screen time doesn't change.",
+   "why": "practice"
+  },
+  "practicePayout": {
+   "text": "What a practice week pays. Usually the full weekly amount.",
+   "why": "practice"
+  },
+  "talk": {
+   "text": "When any of the chores you tick is missed, the week is flagged 'Talk with your child' for guardians. You can tick as many chores as you like; each one counts on its own. Kids don't lose anything extra: no money and no screen time."
+  },
+  "talkFlag.enabled": {
+   "text": "Turns the 'talk' flag on or off."
+  },
+  "summaries": {
+   "text": "Times for the nightly and Sunday summaries. They are saved now; sending summaries isn't switched on yet, so nothing is sent."
+  },
+  "summaries.nightly": {
+   "text": "When the nightly summary would be prepared."
+  },
+  "summaries.sunday": {
+   "text": "When the weekly summary would be prepared."
+  },
+  "exceptions": {
+   "text": "Sick days, travel or big events. Chores on these days count as excused. Leave 'which chores' empty to excuse the whole day. To excuse a whole day or a date range quickly, use 'Excuse today' or 'Excuse a date or a range' on the board.",
+   "why": "exceptions"
+  },
+  "kiosk": {
+   "text": "How a shared kitchen screen looks. Adding ?theme= or &dim= to the kiosk link overrides this."
+  },
+  "kiosk.dim": {
+   "text": "Dims the kitchen screen at night."
+  },
+  "kiosk.dimStart": {
+   "text": "Hour the screen starts dimming (0–23)."
+  },
+  "kiosk.dimEnd": {
+   "text": "Hour the screen stops dimming (0–23)."
+  },
+  "lock": {
+   "text": "Stops accidental edits to old weeks. After this many days past the end of a week, changing it needs an extra confirm. 0 turns it off."
+  },
+  "review": {
+   "text": "Flags a week for a chat if more chores than this were excused."
+  },
+  "savings": {
+   "text": "Shows part of the payout as 'to savings'. Display only; no money moves."
+  },
+  "pair": {
+   "text": "Lets a shared screen show the board without anyone signing in. The link works once and expires in 24 hours. The screen can only view the board. Revoke stops it."
+  },
+  "from": {
+   "text": "Changes normally start next week, so this week's rules don't change while your child is working on it. Applying to a week that has already started needs an extra confirm.",
+   "why": "review"
+  },
+  "household": {
+   "text": "Your household's name, guardians and children.",
+   "why": "household"
+  },
+  "guardians": {
+   "text": "Adults who help. Guardians can edit; view-only guardians can look. Saving here stores the list; sign-in access is set up separately by the account owner.",
+   "why": "guardians"
+  },
+  "children": {
+   "text": "Each child has their own chores and rules. Removing a child keeps their history unless you choose to erase it.",
+   "why": "children"
+  }
+ },
+ "articles": [
+  {
+   "id": "start-parents",
+   "section": "Getting started",
+   "title": "Getting started for guardians",
+   "audience": "parents",
+   "tags": "setup start new guardian first",
+   "body": [
+    "Welcome! The app keeps a simple weekly chore chart for each child and works out the allowance and screen time for you.",
+    "1. Run the setup interview. It asks one question at a time: your household, guardians, children, chores, money rules and payday. Tap “Why?” on any step for the reasoning and a sensible default.",
+    "2. Start with a practice week. It pays the full amount while everyone learns the routine.",
+    "3. Each evening, open the board and mark each chore Done, Needs redo or Excused. Your child sees it right away.",
+    "4. On payday, open “Week tally” to see the payout, misses and next week's screen time.",
+    "5. Change rules any time in Settings. Changes start next week unless you confirm otherwise.",
+    "Tip: add the app to your home screen so it opens like a regular app."
+   ]
+  },
+  {
+   "id": "start-kids",
+   "section": "Getting started",
+   "title": "Getting started for kids",
+   "audience": "kids",
+   "tags": "kid child start how",
+   "body": [
+    "This is your chore board. It shows what to do today and how your week is going.",
+    "• Your chores are grouped by time of day: Morning, After school, Evening and Bedtime.",
+    "• Tap a chore to see how to do it and when it's due.",
+    "• A teal check means done. “Redo” means do it again. “Excused” means it doesn't count today (like a sick day).",
+    "• The big number at the top is your allowance this week. The bar shows how close you are to the most you can get.",
+    "• Do everything for a whole week and you may earn a bonus!"
+   ]
+  },
+  {
+   "id": "faq-allowance",
+   "section": "FAQ",
+   "title": "How is the allowance worked out?",
+   "audience": "parents",
+   "tags": "money payout allowance amount calculate",
+   "body": [
+    "Each week starts at the weekly amount. Each miss takes off the “money off per miss”, up to the weekly limit. The payout never goes below the lowest weekly payout (the floor). A perfect week can add the bonus.",
+    "Example: $12 a week, $2 off per miss, floor $4. Two misses = $8."
+   ]
+  },
+  {
+   "id": "faq-deductions",
+   "section": "FAQ",
+   "title": "How do deductions work?",
+   "audience": "parents",
+   "tags": "miss deduction money off penalty cap",
+   "body": [
+    "Every missed chore (or missed time slot) counts as one miss, unless it's in a chore group that counts as one miss. Excused chores never count.",
+    "The weekly limit (“most money off in a week”) caps how much can come off."
+   ]
+  },
+  {
+   "id": "faq-excuse-day",
+   "section": "FAQ",
+   "title": "How do I excuse a whole day or a few days?",
+   "audience": "parents",
+   "tags": "excuse excused sick day travel skip whole day range today undo banner",
+   "body": [
+    "On the board, tap “Excuse today” to excuse every chore for the child you're viewing today. To excuse several days, open “Excuse a date or a range…”, pick the first and last day (up to 60 days ahead), choose one child or All kids, and add an optional reason (up to 120 characters).",
+    "Only guardians can excuse days. Kids can't create or request one. Excusing a day that has already passed asks you to confirm first.",
+    "Chores already marked Done that day stay Done. Excused chores never count as misses and still count toward a complete week. No reminders or overdue alerts are sent for an excused day.",
+    "Whole-day and range excuses don't count toward the “lots of excused chores” review flag.",
+    "An “Excused today” banner shows on the board, the kid's view and the kitchen screen. Changed your mind? Tap Undo next to the excuse. Every excuse and undo is saved in the change history in Settings."
+   ]
+  },
+  {
+   "id": "faq-groups",
+   "section": "FAQ",
+   "title": "What are chore groups?",
+   "audience": "parents",
+   "tags": "group fail together one miss",
+   "body": [
+    "A group is a set of chores that are really one job, like “tidy bedroom” and “tidy bathroom” at night.",
+    "With “Group counts as one miss”, missing several chores from the group on the same day counts as just one miss. With “Each miss counts”, every chore counts separately.",
+    "You can also group a chore with itself so that all its time slots in a day count as one miss."
+   ]
+  },
+  {
+   "id": "faq-slots",
+   "section": "FAQ",
+   "title": "What are time-of-day slots?",
+   "audience": "parents",
+   "tags": "slot time morning evening bedtime after school",
+   "body": [
+    "A chore can happen more than once a day, for example Morning and Evening. Each slot is its own check-off on the board and can be its own miss.",
+    "Use a set time (like 3:30 PM) for something that has a real deadline. Slots show up grouped by time of day on the phone and the kitchen screen."
+   ]
+  },
+  {
+   "id": "faq-screen",
+   "section": "FAQ",
+   "title": "How does the screen-time limit work?",
+   "audience": "parents",
+   "tags": "screen time hours limit drop",
+   "body": [
+    "Your child starts with the daily screen hours you set. If a week has more misses than the limit, next week drops by the set hours. A perfect week wins hours back, up to the most hours a day.",
+    "Practice weeks never change screen time."
+   ]
+  },
+  {
+   "id": "faq-practice",
+   "section": "FAQ",
+   "title": "What is a practice (grace) week?",
+   "audience": "parents",
+   "tags": "practice grace week trial",
+   "body": [
+    "A practice week pays a flat amount (usually the full allowance). Misses still show, so everyone can see what would have counted, but nothing comes off and screen time doesn't change.",
+    "It's a gentle way to start, or to restart after a holiday."
+   ]
+  },
+  {
+   "id": "faq-payout",
+   "section": "FAQ",
+   "title": "When and how is the allowance paid?",
+   "audience": "parents",
+   "tags": "payday pay paid money day",
+   "body": [
+    "The app shows the amount and the payday you chose. It doesn't move money: you pay in cash, by transfer, or however suits your family.",
+    "Paying a day or two after the week ends gives time to sort out any disagreements first."
+   ]
+  },
+  {
+   "id": "faq-nextweek",
+   "section": "FAQ",
+   "title": "Why do changes start next week?",
+   "audience": "parents",
+   "tags": "next week rule change retroactive",
+   "body": [
+    "So the rules don't change in the middle of a week your child is already working on. If you really need to change the current week, confirm it when you save."
+   ]
+  },
+  {
+   "id": "trouble-sync",
+   "section": "Troubleshooting",
+   "title": "Changes aren't showing on another phone",
+   "audience": "parents",
+   "tags": "sync refresh update stale other device",
+   "body": [
+    "Screens update by themselves within a few seconds when they're online, and at least every 45 seconds.",
+    "Pull down on the board to refresh. If it still looks old, check the “Last synced” time at the bottom.",
+    "Make sure both people are signed in to the same household."
+   ]
+  },
+  {
+   "id": "trouble-offline",
+   "section": "Troubleshooting",
+   "title": "Using the app offline",
+   "audience": "parents",
+   "tags": "offline no internet queue airplane",
+   "body": [
+    "You can still mark chores without a connection. They're saved on the phone and sent automatically when you're back online, in the order you made them.",
+    "A notice at the bottom shows when you're offline. Settings need a connection."
+   ]
+  },
+  {
+   "id": "trouble-update",
+   "section": "Troubleshooting",
+   "title": "What does “Update ready” mean?",
+   "audience": "parents",
+   "tags": "update ready banner reload new version",
+   "body": [
+    "A newer version of the app is available. Tap the banner to reload. Nothing you've marked is lost; anything not yet sent is kept and sent after the reload.",
+    "Shared kitchen screens update themselves."
+   ]
+  },
+  {
+   "id": "trouble-kiosk",
+   "section": "Troubleshooting",
+   "title": "Kitchen screen (kiosk) and pairing",
+   "audience": "parents",
+   "tags": "kiosk tablet kitchen screen pair pairing frame",
+   "body": [
+    "A shared screen can show the board for every child. Open the board link with ?kiosk=1 (add &child=all to stack every child).",
+    "Pairing lets a screen show the board without anyone signing in. A guardian creates a one-time link that expires in 24 hours; the screen can only view. Remove a screen any time from Settings.",
+    "If the screen says it isn't paired, ask a guardian for a new link. If sign-in is blocked inside the screen's built-in browser, try another browser on the device or use pairing."
+   ]
+  },
+  {
+   "id": "trouble-theme",
+   "section": "Troubleshooting",
+   "title": "Light and dark mode",
+   "audience": "parents",
+   "tags": "dark light theme mode night dim",
+   "body": [
+    "At the bottom of the board, choose Match phone, Light or Dark. On a kitchen screen, add &theme=dark or &theme=light to the link, and &dim=22-7 to dim at night."
+   ]
+  },
+  {
+   "id": "trouble-access",
+   "section": "Troubleshooting",
+   "title": "A guardian shows “Pending access”",
+   "audience": "parents",
+   "tags": "guardian pending access invite sign in",
+   "body": [
+    "Adding a guardian stores them in your household. Being able to sign in is a separate step done by the account owner. Until then the guardian shows “Pending access”."
+   ]
+  },
+  {
+   "id": "setup-over",
+   "section": "FAQ",
+   "title": "Editing setup vs starting over",
+   "audience": "parents",
+   "tags": "reset start over edit setup archive backup previous",
+   "body": [
+    "“Edit setup” walks through the interview with your current answers filled in.",
+    "“Restart setup interview” walks through household, members, chores and allowance again with your answers filled in; nothing is erased. “Reset all data” erases everything for the household and starts the interview from blank: type RESET to confirm. The server keeps a snapshot first, so a guardian can tap “Undo the last reset”."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Allowance",
+   "def": "The money your child gets for a week."
+  },
+  {
+   "term": "Miss",
+   "def": "A chore (or time slot) marked Needs redo."
+  },
+  {
+   "term": "Excused",
+   "def": "A chore that doesn't count that day, e.g. a sick day. Never a miss. A guardian can excuse a whole day or a date range from the board."
+  },
+  {
+   "term": "Floor",
+   "def": "The lowest weekly payout. Misses can't take the allowance below it."
+  },
+  {
+   "term": "Bonus",
+   "def": "Extra money for a perfect week."
+  },
+  {
+   "term": "Slot",
+   "def": "A time of day for a chore. Each slot is its own check-off."
+  },
+  {
+   "term": "Chore group",
+   "def": "Chores that fail together: missing several on one day can count as one miss."
+  },
+  {
+   "term": "Practice week",
+   "def": "A grace week that pays a flat amount; nothing comes off."
+  },
+  {
+   "term": "Next-week rule",
+   "def": "Rule changes start next Sunday unless you confirm otherwise."
+  },
+  {
+   "term": "Guardian",
+   "def": "An adult in the household. Guardians can edit; view-only guardians can look."
+  },
+  {
+   "term": "Kiosk",
+   "def": "A shared screen, like a kitchen tablet, showing the board."
+  },
+  {
+   "term": "Payday",
+   "def": "The day you hand over the allowance."
+  }
+ ]
+}
