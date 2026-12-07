@@ -51,7 +51,6 @@ The demo clock is frozen at **Wed Dec 9, 2026, 5:30 PM** so the screens always l
 - `app/` demo copy of the app: `src/`, `ui/`, `content/`, `migrations/` (database schema), `demo/` (seed data + local server), `test/helpers/d1.js` (SQLite shim for D1)
 - `screenshots/` six PNGs
 - `tools/capture.py` screenshot script; `tools/captured-text/` the visible text of each captured screen (used for the privacy check)
-- `PRIVACY-CHECK.md` what was scrubbed and the grep results
 
 ## Not included on purpose
 Deployment scripts, the real household's data, rollback scripts, internal status notes, and anything that talks to a cloud account. This folder is a **draft for review**; nothing has been published or deployed.
